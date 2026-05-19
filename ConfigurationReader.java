@@ -16,6 +16,8 @@ public class ConfigurationReader {
 
             //3- Load the properties object using FileInputStream object
             properties.load(file);
+		IOException
+			java.util.Properties
 
             //close the file
             file.close();
@@ -29,3 +31,4 @@ public class ConfigurationReader {
         return properties.getProperty(keyword);
     }
 }
+
